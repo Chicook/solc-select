@@ -1,3 +1,4 @@
+import utils.session
 import argparse
 import subprocess
 import sys
